@@ -1,0 +1,174 @@
+.banner{
+
+position:relative;
+width:92%;
+margin:auto;
+height:520px;
+border-radius:18px;
+overflow:hidden;
+cursor:pointer;
+
+}
+
+/* image */
+
+.banner-img{
+
+width:100%;
+height:100%;
+object-fit:cover;
+
+}
+
+/* gradient overlay */
+
+.overlay{
+
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+
+background:linear-gradient(
+to right,
+rgba(0,0,0,0.75),
+rgba(0,0,0,0.2),
+rgba(0,0,0,0)
+);
+
+}
+
+/* tag */
+.banner{
+position:relative;
+}
+
+.india-tag{
+position:absolute;
+
+top:1px;   /* move closer to top */
+left:45px;
+
+background:#e11b1b;
+color:white;
+
+font-size:9px;
+font-weight:600;
+
+letter-spacing:0.7px;
+text-transform:uppercase;
+
+padding:3px 8px;
+
+border-radius:3px;
+
+z-index:10;
+}
+
+/* default state */
+
+.read-btn{
+position:absolute;
+left:40px;
+bottom:70px;
+
+padding:12px 28px;
+
+border-radius:40px;
+border:2px solid white;
+
+background:red;
+color:white;
+
+display:flex;
+align-items:center;
+gap:8px;
+
+font-weight:600;
+font-size:14px;
+
+cursor:pointer;
+transition:all 0.35s ease;
+}
+
+/* when cursor enters banner */
+
+.banner:hover .read-btn{
+border:2px solid #ff2b2b;
+background:black;
+}
+
+/* when hovering the button */
+
+.read-btn:hover{
+background:black;
+border:2px solid #ff2b2b;
+}
+
+/* arrow animation */
+
+.arrow{
+display:inline-block;
+transform:rotate(-35deg);
+transition:all 0.35s ease;
+}
+
+.banner:hover .arrow{
+transform:rotate(0deg) translateX(4px);
+}
+
+/* bookmark */
+
+.bookmark{
+
+position:absolute;
+top:20px;
+right:20px;
+
+background:white;
+width:40px;
+height:40px;
+
+border-radius:50%;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+font-size:18px;
+color:red;
+
+cursor:pointer;
+
+}
+
+/* dots */
+
+
+/* responsive */
+
+@media(max-width:768px){
+
+.banner{
+
+height:360px;
+
+}
+
+.read-btn{
+
+left:20px;
+bottom:40px;
+padding:10px 20px;
+
+}
+
+.tag{
+
+top:15px;
+left:15px;
+
+}
+
+}
